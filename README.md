@@ -27,6 +27,6 @@ Sonraki sürümler arka planda kendisi iner. Ana menüde **Yeniden başlat** dü
    xattr -cr /Applications/Blokmates.app
    ```
 
-Yeni sürüm çıkınca ana menüde **İndir** düğmesi görünür, aynı adımlarla eskisinin yerine koyarsın.
+0.17.0'dan sonraki sürümlerde ana menüde **Güncelle** düğmesi çıkar: basınca iner, eskisinin yerine geçer ve kendini yeniden açar. Bunun için uygulama **Uygulamalar** klasöründe olmalı. Olmazsa eski sürümün kalır, aynı adımlarla elle kurarsın.
 
 Bu uyarılar, uygulama henüz Apple ve Microsoft'a kayıtlı (imzalı) olmadığı için çıkıyor.
